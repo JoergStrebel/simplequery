@@ -10,6 +10,9 @@
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
+# Maven build output (generated sources, compiled classes, artifacts)
+target/
+
 # Package Files #
 *.jar
 *.war
